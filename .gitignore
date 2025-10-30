@@ -1,0 +1,12 @@
+node_modules/
+.env
+.next/
+artifacts/
+cache/
+typechain/
+typechain-types/
+deployments/
+coverage/
+coverage.json
+.vscode/
+.DS_Store

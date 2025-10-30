@@ -1,0 +1,64 @@
+Arguments: 
+  /home/sanskar/.nvm/versions/node/v22.18.0/bin/node /home/sanskar/.nvm/versions/node/v22.18.0/bin/yarn add next react react-dom
+
+PATH: 
+  /home/sanskar/.vscode-server/bin/7d842fb85a0275a4a8e4d7e040d2625abbf7f084/bin/remote-cli:/home/sanskar/.nvm/versions/node/v22.18.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Users/Asus/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Asus/AppData/Local/Programs/Ollama:/mnt/c/Users/Asus/.lmstudio/bin:/mnt/d/mingw64/bin:/mnt/c/MinGW/bin:/mnt/c/Users/Asus/AppData/Roaming/npm:/mnt/c/Users/Asus/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin:/home/sanskar/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  22.18.0
+
+Platform: 
+  linux x64
+
+Trace: 
+  Error: https://raw.githubusercontent.com/oscario2/wp5-cra-polyfill/91431fa2c67aaa1247309e04799254a2e8a949d7/package.json: Request "https://raw.githubusercontent.com/oscario2/wp5-cra-polyfill/91431fa2c67aaa1247309e04799254a2e8a949d7/package.json" returned a 429
+      at params.callback [as _callback] (/home/sanskar/.nvm/versions/node/v22.18.0/lib/node_modules/yarn/lib/cli.js:66154:18)
+      at self.callback (/home/sanskar/.nvm/versions/node/v22.18.0/lib/node_modules/yarn/lib/cli.js:140890:22)
+      at Request.emit (node:events:518:28)
+      at Request.<anonymous> (/home/sanskar/.nvm/versions/node/v22.18.0/lib/node_modules/yarn/lib/cli.js:141862:10)
+      at Request.emit (node:events:518:28)
+      at IncomingMessage.<anonymous> (/home/sanskar/.nvm/versions/node/v22.18.0/lib/node_modules/yarn/lib/cli.js:141784:12)
+      at Object.onceWrapper (node:events:632:28)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+npm manifest: 
+  {
+    "name": "nextjs-smartcontract-lottery-fcc",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "lint": "next lint"
+    },
+    "dependencies": {
+      "moralis": "^1.8.0",
+      "next": "12.1.5",
+      "react": "18.0.0",
+      "react-dom": "18.0.0",
+      "react-moralis": "^1.4.0",
+      "web3uikit": "^0.1.159"
+    },
+    "devDependencies": {
+      "autoprefixer": "^10.4.4",
+      "eslint": "8.13.0",
+      "eslint-config-next": "12.1.5",
+      "postcss": "^8.4.12",
+      "tailwindcss": "^3.0.24"
+    },
+    "main": "index.js",
+    "author": "Sanskar gupta <sg3427195@gmail.com>",
+    "license": "MIT"
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile
